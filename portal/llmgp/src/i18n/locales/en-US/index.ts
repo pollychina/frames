@@ -1,0 +1,40 @@
+export default {
+  app: {
+    title: 'LLMG',
+  },
+  common: {
+    placeholder: 'Coming soon',
+  },
+  header: {
+    logout: 'Sign out',
+    logoutConfirm: 'Sign out of the current account?',
+    theme: 'Theme',
+    language: 'Language',
+  },
+  login: {
+    title: 'Sign in',
+    user: 'Username',
+    pwd: 'Password',
+    submit: 'Sign in',
+    required: 'Required',
+  },
+  menu: {
+    gateway: 'Gateway',
+    gatewayApi: 'APIs',
+    gatewayApiModel: 'API models',
+    gatewayModel: 'Models',
+    provider: 'Providers',
+    providerList: 'Providers',
+    providerAccount: 'Accounts',
+    providerApi: 'APIs',
+    providerApiModel: 'API models',
+    providerModel: 'Models',
+    route: 'Routes',
+    routeApiModel: 'API model routes',
+    proxy: 'Proxy',
+    proxyObject: 'Objects',
+    proxyRoute: 'Routes',
+    system: 'System',
+    systemUser: 'Users',
+  },
+}

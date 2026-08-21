@@ -1,0 +1,40 @@
+export default {
+  app: {
+    title: 'LLMG',
+  },
+  common: {
+    placeholder: '页面建设中',
+  },
+  header: {
+    logout: '退出',
+    logoutConfirm: '确定退出当前账户？',
+    theme: '主题',
+    language: '语言',
+  },
+  login: {
+    title: '登录',
+    user: '用户名',
+    pwd: '密码',
+    submit: '登录',
+    required: '请输入',
+  },
+  menu: {
+    gateway: '网关',
+    gatewayApi: 'API',
+    gatewayApiModel: 'API 模型',
+    gatewayModel: '模型',
+    provider: '供应商',
+    providerList: '供应商',
+    providerAccount: '账号',
+    providerApi: 'API',
+    providerApiModel: 'API 模型',
+    providerModel: '模型',
+    route: '路由',
+    routeApiModel: 'API 模型路由',
+    proxy: '代理',
+    proxyObject: '对象',
+    proxyRoute: '路由',
+    system: '系统',
+    systemUser: '用户',
+  },
+}
